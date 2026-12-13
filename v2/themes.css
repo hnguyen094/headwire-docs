@@ -1,8 +1,9 @@
-/* The page's two themes, as the app has them: Standard, in the system's type, clean line work on a plain
-   ground, and Sketch, pencil on paper. Each is a set of the custom properties below, light and dark,
-   and nothing else; v2.css and wayfinding.css draw every theme from them, and the drawing takes
-   its own colours per theme (js/sketch.js, js/lines.js). The page's head picks the theme before
-   the first paint (index.html); without scripts the page is Standard. */
+/* The page's themes, as the app has them (src/Packages/HeadwireDesign/decisions/theming.md): Tinted,
+   in the system's type, clean line work on a plain ground in one of the app's tints, and Sketch,
+   pencil on paper. Each is a set of the custom properties below, light and dark, and nothing else;
+   v2.css and wayfinding.css draw every theme from them, and the drawing takes its own colours per
+   family (js/sketch.js, js/lines.js). The page's head picks the theme before the first paint
+   (js/theme-pick.js); without scripts the page is Tinted in Teal. */
 
 /* Quicksand (SIL Open Font License 1.1, fonts/OFL.txt), the app's Sketch typeface, unmodified in
    Regular and Bold, served from this site as WOFF2. Only Sketch fetches it. */
@@ -21,9 +22,22 @@
     src: url("fonts/quicksand-bold.woff2") format("woff2");
 }
 
-/* Standard: clean and high in contrast. System type, and the drawing as line work (js/lines.js) on
-   one plain ground, near-black by night and white by day, with one electric accent for the
-   controls; sharp glass cards with thin bright edges over it. */
+/* The app's tints, each an accent and a deeper fill with their Increase Contrast values, as the app
+   has them (TintChoice+Accent.swift). The fill passes 5:1 under white and as text on white, so it is
+   the accent by day; the accent passes 4.5:1 on a dark row, so it is the accent by night. A tint
+   sets only these; the picker's swatches take them too (js/theme.js). */
+:root, [data-tint="teal"] { --tint: #14a68e; --tint-more: #19d0b2; --tint-fill: #0f7b69; --tint-fill-more: #0b6153; }
+[data-tint="sky"] { --tint: #029fdb; --tint-more: #25ace9; --tint-fill: #0c75a3; --tint-fill-more: #035d83; }
+[data-tint="cobalt"] { --tint: #648fff; --tint-more: #749bff; --tint-fill: #2d5be3; --tint-fill-more: #1f45b8; }
+[data-tint="iris"] { --tint: #9a80ff; --tint-more: #a891ff; --tint-fill: #6a4de6; --tint-fill-more: #5233c9; }
+[data-tint="orchid"] { --tint: #d466ed; --tint-more: #dc7cf1; --tint-fill: #a43cc4; --tint-fill-more: #84269f; }
+[data-tint="clay"] { --tint: #c1876d; --tint-more: #cf947a; --tint-fill: #976048; --tint-fill-more: #7e4a32; }
+[data-tint="moss"] { --tint: #919a57; --tint-more: #9ea764; --tint-fill: #6b7231; --tint-fill-more: #555b17; }
+[data-tint="pencil"] { --tint: #8f94a3; --tint-more: #9ca1af; --tint-fill: #5d616e; --tint-fill-more: #474a55; }
+
+/* Tinted: clean and high in contrast. System type, and the drawing as line work (js/lines.js) on
+   one plain ground, near-black by night and white by day, with the tint for the controls; sharp
+   glass cards with thin edges over it. */
 :root {
     color-scheme: light dark;
     --sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
@@ -35,17 +49,17 @@
     --card: rgba(255, 255, 255, 0.8);
     --ink: #0a0c14;
     --ink-soft: #3c4150;
-    --accent: #0038ff;
+    --accent: var(--tint-fill);
     --accent-ink: #ffffff;
     --shadow: rgba(10, 12, 20, 0.12);
     --sheet: var(--paper);
     --card-border: 1px solid rgba(10, 12, 20, 0.9);
     --card-radius: 12px;
-    --card-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9), 0 0 0 3px rgba(0, 56, 255, 0.06), 0 12px 32px var(--shadow);
+    --card-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9), 0 0 0 3px color-mix(in srgb, var(--accent) 6%, transparent), 0 12px 32px var(--shadow);
     --glass: blur(16px) saturate(1.4);
-    --button-face: var(--accent);
+    --button-face: var(--tint-fill);
     --button-ink: var(--accent-ink);
-    --button-hover: #002bc4;
+    --button-hover: var(--tint-fill-more);
     --button-radius: 8px;
     --mark-radius: 2px;
     --tag-border: 1px solid rgba(10, 12, 20, 0.85);
@@ -58,13 +72,11 @@
         --card: rgba(6, 8, 14, 0.78);
         --ink: #f2f5fa;
         --ink-soft: #aab3c4;
-        --accent: #2ee6ff;
-        --accent-ink: #001418;
+        --accent: var(--tint);
         --shadow: rgba(0, 0, 0, 0.6);
-        --card-border: 1px solid rgba(160, 240, 255, 0.6);
-        --card-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22), 0 0 22px rgba(46, 230, 255, 0.12), 0 12px 34px var(--shadow);
-        --button-hover: #8ef2ff;
-        --tag-border: 1px solid rgba(160, 240, 255, 0.6);
+        --card-border: 1px solid color-mix(in srgb, var(--accent) 60%, transparent);
+        --card-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22), 0 0 22px color-mix(in srgb, var(--accent) 12%, transparent), 0 12px 34px var(--shadow);
+        --tag-border: 1px solid color-mix(in srgb, var(--accent) 60%, transparent);
     }
 }
 
@@ -118,6 +130,10 @@
     }
 }
 @media (prefers-contrast: more) {
+    :root {
+        --tint: var(--tint-more);
+        --tint-fill: var(--tint-fill-more);
+    }
     :root, :root[data-theme="sketch"] {
         --ink-soft: var(--ink);
         --card-border: 2px solid var(--ink);

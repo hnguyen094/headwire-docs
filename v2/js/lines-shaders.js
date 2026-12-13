@@ -1,4 +1,4 @@
-// Standard's full-screen pass (lines.js): the same two targets the sketch's geometry pass fills
+// Tinted's full-screen pass (lines.js): the same two targets the sketch's geometry pass fills
 // (sketch-shaders.js), drawn as line work on a plain ground, then smoothed. The desk is near the
 // ground's colour, its silhouettes and creases fine lines in the line colour; screens show their
 // picture.

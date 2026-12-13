@@ -1,4 +1,4 @@
-// Standard's look for the drawing: the sketch's geometry pass (sketch.js) drawn as line work on a
+// Tinted's look for the drawing: the sketch's geometry pass (sketch.js) drawn as line work on a
 // plain ground by lines-shaders.js, in colours by colour scheme that match the page's own
 // (themes.css).
 import * as THREE from 'three';

@@ -1,6 +1,6 @@
 // Drawing as the page scrolls: the camera follows the scroll a moment behind, a drag turns it,
 // and for BOIL_FOR after the last thing that woke the drawing Sketch's pencil lines boil six times
-// a second; Standard's lines hold still. Frames run only while something moves or the lines do
+// a second; Tinted's lines hold still. Frames run only while something moves or the lines do
 // (loop.js), and fewer pixels are drawn while that
 // makes slow frames quicker (governor.js).
 import { createLoop } from './loop.js';

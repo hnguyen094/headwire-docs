@@ -60,7 +60,7 @@ void main() {
         float sky = 0.5 + 0.5 * w.y;
         shade = vec3(tone * (0.44 + 0.42 * lambert + 0.2 * sky));
     }
-    // Kind 2 is the room behind the desk: a solid to the sketch, and a backdrop to Standard (lines.js).
+    // Kind 2 is the room behind the desk: a solid to the sketch, and a backdrop to Tinted (lines.js).
     gShade = vec4(shade, kind > 1.5 ? 0.85 : kind > 0.5 ? 0.5 : 1.0);
     gData = vec4(n.xy * 0.5 + 0.5, packDepth(vDepth));
 }`;

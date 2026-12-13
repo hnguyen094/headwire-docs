@@ -8,16 +8,9 @@
 <meta name="description" content="The one screen, how the picture fits, the buttons over it, what the stream tells you, capture, clipboard and files, sound, and iPhone Duo.">
 <link rel="icon" href="../assets/headwire.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
-<script>
-// The theme is picked before the first paint, as on the home page: ?theme=, else the reader's
-// last choice, else Standard.
-(() => {
-    let theme = new URLSearchParams(location.search).get('theme');
-    try { theme ??= localStorage.getItem('headwire-theme'); } catch {}
-    document.documentElement.dataset.theme = theme === 'sketch' ? 'sketch' : 'standard';
-})();
-</script>
+<script src="../v2/js/theme-pick.js"></script>
 <link rel="stylesheet" href="../v2/themes.css">
+<link rel="stylesheet" href="../v2/theme-switch.css">
 <link rel="stylesheet" href="manual.css">
 <script type="module" src="theme.js"></script>
 </head>
@@ -35,7 +28,7 @@
 </nav>
 <fieldset class="theme-switch" hidden>
 <legend>Theme</legend>
-<label><input type="radio" name="theme" value="standard"><span>Standard</span></label>
+<label><input type="radio" name="theme" value="tinted"><span>Tinted</span></label>
 <label><input type="radio" name="theme" value="sketch"><span>Sketch</span></label>
 </fieldset>
 </header>
@@ -70,7 +63,7 @@
 <li><b class="ui">Capture</b>: <a href="#capture">screenshots and recordings</a>.</li>
 <li><b class="ui">Picture in Picture</b>: <a href="extras.html#picture-in-picture">a small window</a>.</li>
 <li><b class="ui">Keyboard</b>: the <a href="input.html#keyboard">on-screen keyboard</a>.</li>
-<li><b class="ui">What works now</b>: <a href="extras.html#what-works-now">what works on this connection</a>.</li>
+<li><b class="ui">What works now</b>, in the Debug mode: <a href="extras.html#what-works-now">what works on this connection</a>.</li>
 <li><b class="ui">Settings</b>: <a href="settings.html">every setting</a>.</li>
 </ol>
 <p>With two Macs, <b class="ui">Macs</b> joins them. While you use the Mac, they fold into a chevron; tap it to open them.</p>
@@ -80,15 +73,15 @@
 <h2 id="scaling">Fit the picture</h2>
 <aside class="video-slot" aria-label="Video">A short video of this is on its way.</aside>
 <div class="task">
-<figure class="shot ipad"><img src="shots/picture-scaling-ipad-dark.avif" alt="Settings › Picture, with 1 on Fit, Fill or Zoom to content." loading="lazy"></figure>
+<figure class="shot ipad"><img src="shots/picture-scaling-ipad-dark.avif" alt="Settings › Picture, with 1 on Fit, Fill or Zoom." loading="lazy"></figure>
 <ol class="steps">
-<li>In <b class="ui">Settings</b> › <b class="ui">Picture</b>, tap <b class="ui">Fit</b>, <b class="ui">Fill</b> or <b class="ui">Zoom to content</b>.</li>
+<li>In <b class="ui">Settings</b> › <b class="ui">Picture</b>, tap <b class="ui">Fit</b>, <b class="ui">Fill</b> or <b class="ui">Zoom</b>.</li>
 </ol>
 </div>
 <ul>
 <li><b class="ui">Fit</b>: all of it.</li>
 <li><b class="ui">Fill</b>: crops the edges.</li>
-<li><b class="ui">Zoom to content</b>: drops your Mac’s black border.</li>
+<li><b class="ui">Zoom</b>: drops your Mac’s black border.</li>
 </ul>
 
 <h2 id="capture">Take a screenshot</h2>

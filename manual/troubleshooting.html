@@ -8,16 +8,9 @@
 <meta name="description" content="What each message in Headwire means and what to do, in the words the app shows.">
 <link rel="icon" href="../assets/headwire.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
-<script>
-// The theme is picked before the first paint, as on the home page: ?theme=, else the reader's
-// last choice, else Standard.
-(() => {
-    let theme = new URLSearchParams(location.search).get('theme');
-    try { theme ??= localStorage.getItem('headwire-theme'); } catch {}
-    document.documentElement.dataset.theme = theme === 'sketch' ? 'sketch' : 'standard';
-})();
-</script>
+<script src="../v2/js/theme-pick.js"></script>
 <link rel="stylesheet" href="../v2/themes.css">
+<link rel="stylesheet" href="../v2/theme-switch.css">
 <link rel="stylesheet" href="manual.css">
 <script type="module" src="theme.js"></script>
 </head>
@@ -35,7 +28,7 @@
 </nav>
 <fieldset class="theme-switch" hidden>
 <legend>Theme</legend>
-<label><input type="radio" name="theme" value="standard"><span>Standard</span></label>
+<label><input type="radio" name="theme" value="tinted"><span>Tinted</span></label>
 <label><input type="radio" name="theme" value="sketch"><span>Sketch</span></label>
 </fieldset>
 </header>
@@ -61,33 +54,31 @@
 <main id="main" class="doc">
 <h1>Troubleshooting</h1>
 <p class="lede">Find what you see: first problems with no message, then each message Headwire shows.</p>
-<nav class="on-page" aria-label="On this page"><h2>On this page</h2><ul><li><a href="#no-message">When there’s no message</a></li><li><a href="#picture">The picture</a></li><li><a href="#own-screen">This screen shows a Mac display, not its own screen</a></li><li><a href="#sound">Sound</a></li><li><a href="#connection">Connecting to Headwire Connect</a></li><li><a href="#pairing">Pairing</a></li><li><a href="#bluetooth">Bluetooth</a></li><li><a href="#permissions">Permissions</a></li><li><a href="#files">Files</a></li><li><a href="#calibration">Calibration</a></li><li><a href="#app-store">Tipping the developer</a></li></ul></nav>
+<nav class="on-page" aria-label="On this page"><h2>On this page</h2><ul><li><a href="#no-message">When there’s no message</a></li><li><a href="#picture">The picture</a></li><li><a href="#own-screen">Show is set to Separate, but this screen mirrors another display</a></li><li><a href="#sound">Sound</a></li><li><a href="#connection">Connecting to Headwire Connect</a></li><li><a href="#pairing">Pairing</a></li><li><a href="#bluetooth">Bluetooth</a></li><li><a href="#permissions">Permissions</a></li><li><a href="#files">Files</a></li><li><a href="#calibration">Calibration</a></li><li><a href="#app-store">Tipping the developer</a></li></ul></nav>
 <p class="note">Still stuck? <a href="../support/">Headwire Support</a>, or <b class="ui">Settings</b> › <b class="ui">About</b> › <b class="ui">Send feedback</b>.</p>
 
 <h2 id="no-message">When there’s no message</h2>
 <aside class="video-slot" aria-label="Video">A short video of this is on its way.</aside>
 <h3 id="black-bars">Black bars around the picture</h3>
-<p>Set <a href="stream.html#scaling">Scaling</a> to <b class="ui">Fill</b> or <b class="ui">Zoom to content</b>.</p>
+<p>Set <a href="stream.html#scaling">Scaling</a> to <b class="ui">Fill</b> or <b class="ui">Zoom</b>.</p>
 <h3 id="soft-text">Text looks soft</h3>
-<p>Set <a href="settings.html#picture">Optimize for</a> to <b class="ui">Sharpness</b>, or pick a larger capture card <a href="settings.html#capture-card-format">resolution</a>. Soft for a few seconds after the network stutters is normal: it turns sharp again by itself.</p>
+<p>Set <a href="settings.html#picture">Profile</a> to <b class="ui">Sharpness</b>, or pick a larger capture card <a href="settings.html#capture-card-format">resolution</a>. Soft for a few seconds after the network stutters is normal: it turns sharp again by itself.</p>
 <h3 id="choppy">Motion looks choppy, or the pointer lags</h3>
-<p>Use a USB cable, and set <a href="settings.html#picture">Optimize for</a> to <b class="ui">Responsiveness</b>.</p>
+<p>Use a USB cable, and set <a href="settings.html#picture">Profile</a> to <b class="ui">Responsiveness</b>. When your Mac’s page says its screen is redrawing slowly, quit heavy apps on your Mac or restart it.</p>
 <h3 id="grey-blacks">Blacks look grey, or colours look off</h3>
-<p>Set <b class="ui">Read as</b> in the <a href="profiles.html#correct-the-picture">capture card’s profile</a>.</p>
+<p>Set <b class="ui">Brightness range</b> or <b class="ui">Colour</b> in the <a href="profiles.html#correct-the-picture">capture card’s profile</a>.</p>
 <h3 id="sound-out-of-step">Sound and picture out of step</h3>
-<p>Move <a href="settings.html#sound">Sound timing</a> <b class="ui">Earlier</b> or <b class="ui">Later</b>. With Headwire Connect, turn on Advanced mode first.</p>
+<p>Move <a href="settings.html#sound">Sound timing</a> <b class="ui">Earlier</b> or <b class="ui">Later</b>. With Headwire Connect, set <a href="settings.html#mode">Mode</a> to <b class="ui">Advanced</b> first.</p>
 <h3 id="silent">No sound, and no message</h3>
-<p>Check <a href="settings.html#sound">Play Mac sound on</a> isn’t <b class="ui">Mac</b>, and this iPad’s or iPhone’s volume.</p>
+<p>Check <a href="settings.html#sound">Play sound on</a> isn’t <b class="ui">Mac</b>, and this iPad’s or iPhone’s volume.</p>
 <h3 id="key-stuck">A key stays held down</h3>
 <p>Tap <b class="ui">Release all keys</b> in <a href="settings.html#keyboard">Keyboard</a>.</p>
 <h3 id="shortcut-missing">Command-Tab doesn’t reach your Mac</h3>
 <p>Press Option-Tab. <a href="input.html#shortcuts">More shortcuts</a>.</p>
 <h3 id="wrong-characters">Keys type the wrong characters</h3>
-<p>Set <a href="settings.html#keyboard">Mac keyboard layout</a> to your Mac’s.</p>
+<p>Set Keyboard’s <a href="settings.html#keyboard">Layout</a> to your Mac’s.</p>
 <h3 id="clicks-do-nothing">Clicks and typing do nothing</h3>
 <p>Set up <a href="capture-card.html#set-up">Bluetooth</a>, or turn on <b class="ui">Input</b> in the <a href="connect-menu.html#streaming-and-input">Headwire Connect menu</a>.</p>
-<h3 id="touch-in-window">Touch does nothing in a window</h3>
-<p>Make Headwire full screen, or use Apple Pencil, a mouse or a trackpad.</p>
 <h3 id="mac-not-listed">Your Mac isn’t in Add Mac</h3>
 <p>On your Mac, turn on <b class="ui">Streaming</b> or <b class="ui">Input</b>. Use a USB cable or the same network.</p>
 <h3 id="headwire-not-in-bluetooth">Headwire isn’t in your Mac’s Bluetooth list</h3>
@@ -121,7 +112,7 @@
 <dt id="pip-didnt-open"><b class="ui">Picture in Picture didn’t open</b></dt><dd>Close another app’s Picture in Picture window, then tap <b class="ui">Try again</b>.</dd>
 </dl>
 
-<h2 id="own-screen">This screen shows a Mac display, not its own screen</h2>
+<h2 id="own-screen">Show is set to Separate, but this screen mirrors another display</h2>
 <aside class="video-slot" aria-label="Video">A short video of this is on its way.</aside>
 <p>The line under <a href="settings.html#mac-page">Show</a> says which to do:</p>
 <ul>
@@ -136,7 +127,7 @@
 <dl>
 <dt id="no-sound-capture-card"><b class="ui">No sound from this capture card</b></dt><dd>Use one that carries sound, or Headwire Connect.</dd>
 <dt id="several-inputs"><b class="ui">Several sound inputs</b></dt><dd>Unplug the ones you don’t need.</dd>
-<dt id="sound-couldnt-start"><b class="ui">Sound couldn’t start</b></dt><dd>Close other sound apps, then set Play Mac sound on to Mac and back.</dd>
+<dt id="sound-couldnt-start"><b class="ui">Sound couldn’t start</b></dt><dd>Close other sound apps, then set Play sound on to Mac and back.</dd>
 <dt id="sound-stopped"><b class="ui">Sound stopped</b></dt><dd>Plug the capture card in again. A call or Siri doesn’t stop it: the sound comes back when they end.</dd>
 <dt id="no-sound-from-mac"><b class="ui">No sound from your Mac</b></dt><dd>On your Mac, turn <b class="ui">Streaming</b> off and on, or <a href="#update-connect">update Headwire Connect</a>.</dd>
 </dl>

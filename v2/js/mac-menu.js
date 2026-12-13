@@ -89,7 +89,7 @@ export function paintMenu(ctx, right) {
     rule(ctx, [x, row, w]);
     row += 22;
     text(ctx, 'Devices', { at: [left, row], size: 14, weight: 600, color: '#7a7a82' });
-    for (const [name, line] of [['iPad', 'Showing and controlling · USB cable'], ['iPhone', 'Showing · Wi-Fi']]) {
+    for (const [name, line] of [['iPad', 'Showing and controlling · USB cable'], ['iPhone', 'Showing and controlling · Wi-Fi']]) {
         row += 32;
         text(ctx, name, { at: [left, row - 8] });
         text(ctx, line, { at: [left, row + 12], size: 14, color: '#6c6c74' });

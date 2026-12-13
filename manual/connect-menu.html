@@ -8,16 +8,9 @@
 <meta name="description" content="The Headwire Connect menu on your Mac, item by item: Streaming, Input, your devices, the capture card, pairing and Settings.">
 <link rel="icon" href="../assets/headwire.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
-<script>
-// The theme is picked before the first paint, as on the home page: ?theme=, else the reader's
-// last choice, else Standard.
-(() => {
-    let theme = new URLSearchParams(location.search).get('theme');
-    try { theme ??= localStorage.getItem('headwire-theme'); } catch {}
-    document.documentElement.dataset.theme = theme === 'sketch' ? 'sketch' : 'standard';
-})();
-</script>
+<script src="../v2/js/theme-pick.js"></script>
 <link rel="stylesheet" href="../v2/themes.css">
+<link rel="stylesheet" href="../v2/theme-switch.css">
 <link rel="stylesheet" href="manual.css">
 <script type="module" src="theme.js"></script>
 </head>
@@ -35,7 +28,7 @@
 </nav>
 <fieldset class="theme-switch" hidden>
 <legend>Theme</legend>
-<label><input type="radio" name="theme" value="standard"><span>Standard</span></label>
+<label><input type="radio" name="theme" value="tinted"><span>Tinted</span></label>
 <label><input type="radio" name="theme" value="sketch"><span>Sketch</span></label>
 </fieldset>
 </header>
@@ -69,7 +62,7 @@
 <li id="streaming-and-input"><b class="ui">Streaming</b>: sends the screen and sound. Needs Screen &amp; System Audio Recording.</li>
 <li><b class="ui">Input</b>: lets your iPad or iPhone control the Mac. Needs Accessibility.</li>
 <li id="devices"><b class="ui">Devices</b>: each paired iPad and iPhone. Point at one to send a file, rename or forget it. Two with the same name show the start of each one’s key after it, there and in Settings.</li>
-<li id="pairing"><b class="ui">Pair a Device…</b>: shows a code to scan or type.</li>
+<li id="pairing"><b class="ui">Pair a Device…</b>: shows a code to scan or type, over your screen until a device pairs. Press Escape or click its close button to stop.</li>
 <li><b class="ui">Settings…</b>: <a href="#settings">the Settings window</a>.</li>
 </ol>
 <p>With both switches off, Headwire can’t find your Mac. Anything that needs fixing shows at the top, with its button.</p>

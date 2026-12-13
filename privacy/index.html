@@ -29,7 +29,7 @@
 <main id="main" class="wrap doc">
 <header>
 <h1>Headwire Privacy Policy</h1>
-<p class="updated">Last updated 2026-11-25</p>
+<p class="updated">Last updated 2026-12-12</p>
 </header>
 
 <section class="summary" aria-label="Summary">
@@ -150,11 +150,12 @@ on your Mac or in CarPlay. Pairing keys are never shared with them.</li>
 <li><strong>Battery readings:</strong> a reading of the device’s charge each minute while Headwire
 is open, to work out what Instant switch costs in battery. Each reading is deleted once Headwire
 takes one two days after it.</li>
-<li><strong>Pictures of your Macs,</strong> if you turn on Glance at your Mac: the newest small
+<li><strong>Pictures of your Macs,</strong> if you turn on Show picture in a widget’s options
+or tap Show picture on the Live Activity: the newest small
 picture of each paired Mac and the one before it, and an older one while a widget or the Live
 Activity still shows it, from Headwire Connect or the capture card, shared with Headwire’s
 widgets on this device, and its Live Activity on iPhone, so they can show it. They never show on
-the Lock Screen. Turning Glance at your Mac off deletes them all, and removing a Mac
+the Lock Screen. Once no widget and no Live Activity shows them, they’re all deleted, and removing a Mac
 deletes its picture. They’re kept out of iCloud and computer backups.</li>
 <li><strong>How many times you’ve opened Headwire,</strong> so it knows when to offer a tip.</li>
 <li><strong>Files you receive</strong> from your Mac, in Headwire’s folder in the Files app (On My
@@ -197,8 +198,8 @@ lists under com.nth.headwire.mac.</li>
 between those two devices:</p>
 <ul>
 <li><strong>From a capture card:</strong> the Mac’s picture and sound come into the iPad over the
-capture card’s USB cable and are shown and played there. They never leave the iPad. With Glance
-at your Mac on, a small picture of the screen is kept for the widgets (see
+capture card’s USB cable and are shown and played there. They never leave the iPad. While a widget or
+the Live Activity shows the Mac’s picture, a small picture of the screen is kept for it (see
 <a href="#stays">What stays on your devices</a>).</li>
 <li><strong>To the Mac over Bluetooth:</strong> the iPad acts as a Bluetooth keyboard and mouse
 and sends your touches, pointer movements and key presses to the Mac you paired it with.</li>
@@ -206,6 +207,8 @@ and sends your touches, pointer movements and key presses to the Mac you paired 
 Wi-Fi) or peer-to-peer Wi-Fi between the two devices:
   <ul>
   <li>the Mac’s screen and sound, to the iPad or iPhone;</li>
+  <li>the sound of the iPad’s or iPhone’s built-in microphone, to the Mac, only while Microphone is on in
+  Headwire’s settings and an app on the Mac records from Headwire Microphone;</li>
   <li>your touches, pointer movements and key presses, to the Mac;</li>
   <li>plain text you copy, both ways (see <a href="#clipboard">Copy and paste</a>);</li>
   <li>files you choose to send, both ways;</li>
@@ -222,9 +225,9 @@ Wi-Fi) or peer-to-peer Wi-Fi between the two devices:
   text fields are in the windows in front, and the text and selection of the field you write in,
   never a password field;</li>
   <li>small pictures of the Mac’s screen: at most one a second while the Mac overview is open on
-  a paired device, where they’re shown and not saved; and, if you turn on Glance at your Mac, one
-  every 15 seconds from each other paired Mac while Headwire keeps playing in the background, kept
-  for the widgets (see <a href="#stays">What stays on your devices</a>).</li>
+  a paired device, where they’re shown and not saved; and, while a widget or
+  the Live Activity shows the Mac’s picture, one every 15 seconds from each other paired Mac while
+  Headwire keeps playing in the background, kept for them (see <a href="#stays">What stays on your devices</a>).</li>
   </ul>
 </li>
 </ul>
@@ -255,20 +258,25 @@ Shortcuts or Siri. It never reads it on its own.</li>
 </ul>
 
 <h2>Permissions, and why each is asked for</h2>
-<p>Each permission is asked for when you first use what needs it. You can turn any of them off
-in Settings on the iPad or iPhone, or in System Settings › Privacy &amp; Security on the Mac; only
-the feature that needs it stops working.</p>
+<p>On the iPad or iPhone, Headwire asks for nothing when it opens. Settings › Permissions in
+Headwire has a switch for Camera, Microphone, Capture card, Bluetooth and Local network, each off
+until you turn it on, and Headwire asks for the permission when you do; pairing with your Mac or
+plugging in a capture card offers the one it needs. You can turn any of them off again there or in
+Settings on the iPad or iPhone, or in System Settings › Privacy &amp; Security on the Mac; only the
+feature that needs it stops working.</p>
 <div class="table-wrap">
 <table>
 <caption>Headwire on iPad and iPhone</caption>
 <thead><tr><th scope="col">Permission</th><th scope="col">Why</th></tr></thead>
 <tbody>
 <tr><td>Camera</td><td>To show the Mac’s screen from a USB capture card, which the system treats
-as a camera. Headwire never uses the built-in cameras, and the video never leaves the
-device.</td></tr>
+as a camera; that video never leaves the device. With Camera on, apps on your Mac can also use the
+built-in camera as Headwire Camera; its video goes to your Mac over its connection and nowhere
+else.</td></tr>
 <tr><td>Microphone</td><td>To play the Mac’s sound from a USB capture card, which the system
-treats as a microphone. Headwire only takes sound from a USB input and never uses the built-in
-or a headset microphone.</td></tr>
+treats as a microphone, and to send the built-in microphone to your Mac only while Microphone is on in
+Headwire’s settings and an app on the Mac records from Headwire Microphone. The microphone’s sound goes to your Mac over its connection and
+nowhere else.</td></tr>
 <tr><td>Bluetooth</td><td>To send your touches, mouse and keyboard to your Mac as a Bluetooth
 keyboard and mouse, also while Headwire is in the background.</td></tr>
 <tr><td>Local Network</td><td>To find Headwire Connect on your Mac and connect to it over the
@@ -284,7 +292,7 @@ choose to save. Headwire can add to your library but can’t see what’s in it.
 <thead><tr><th scope="col">Permission</th><th scope="col">Why</th></tr></thead>
 <tbody>
 <tr><td>Screen Recording</td><td>To stream the Mac’s screen and sound to your paired iPad or
-iPhone, and to take the small pictures for the Mac overview and Glance at your Mac, only while
+iPhone, and to take the small pictures for the Mac overview, the widgets and the Live Activity, only while
 one is connected. Headwire Connect takes the sound the Mac plays, never the Mac’s
 microphone.</td></tr>
 <tr><td>Accessibility</td><td>To turn your touches, pointer and key presses from the iPad or iPhone

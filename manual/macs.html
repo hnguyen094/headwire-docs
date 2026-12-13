@@ -8,16 +8,9 @@
 <meta name="description" content="How to pair your iPad or iPhone with Headwire Connect on your Mac, and how to switch between more than one Mac.">
 <link rel="icon" href="../assets/headwire.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
-<script>
-// The theme is picked before the first paint, as on the home page: ?theme=, else the reader's
-// last choice, else Standard.
-(() => {
-    let theme = new URLSearchParams(location.search).get('theme');
-    try { theme ??= localStorage.getItem('headwire-theme'); } catch {}
-    document.documentElement.dataset.theme = theme === 'sketch' ? 'sketch' : 'standard';
-})();
-</script>
+<script src="../v2/js/theme-pick.js"></script>
 <link rel="stylesheet" href="../v2/themes.css">
+<link rel="stylesheet" href="../v2/theme-switch.css">
 <link rel="stylesheet" href="manual.css">
 <script type="module" src="theme.js"></script>
 </head>
@@ -35,7 +28,7 @@
 </nav>
 <fieldset class="theme-switch" hidden>
 <legend>Theme</legend>
-<label><input type="radio" name="theme" value="standard"><span>Standard</span></label>
+<label><input type="radio" name="theme" value="tinted"><span>Tinted</span></label>
 <label><input type="radio" name="theme" value="sketch"><span>Sketch</span></label>
 </fieldset>
 </header>
@@ -74,7 +67,7 @@
 <tr><td><b class="ui">On this network</b></td><td>Type the code your Mac shows. If your Mac turns it down, the numbers clear so you can type them again.</td></tr>
 </tbody>
 </table>
-<p>Or scan the code on your Mac with the <b class="system">Camera</b> app. <a href="headwire-connect.html#first-run">Set up Headwire Connect</a>.</p>
+<p>Or scan the code on your Mac with the <b class="system">Camera</b> app. <a href="headwire-connect.html#first-run">Set up Headwire Connect</a>. A capture card needs no pairing on iPad: plug it in.</p>
 
 <h2 id="switch">Switch Macs</h2>
 <aside class="video-slot" aria-label="Video">A short video of this is on its way.</aside>

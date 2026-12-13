@@ -1,0 +1,49 @@
+/* The theme picker in every page's header (js/theme.js), shown once scripts can keep the choice: a
+   segmented control of Tinted and Sketch, and while Tinted is chosen a swatch for each of its
+   tints, as the app's Appearance settings offer them. Each control's name is for screen readers;
+   the theme labels say the rest, and each swatch carries its tint's name for screen readers and
+   on hover. The chosen swatch wears a ring, so the choice never rests on colour alone. */
+.theme-picker { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
+.theme-switch[hidden] { display: none; }
+.theme-switch, .tint-switch {
+    display: flex;
+    margin: 0;
+    padding: 2px;
+    border: var(--tag-border);
+    border-radius: var(--button-radius);
+    background: var(--card);
+    -webkit-backdrop-filter: var(--glass);
+    backdrop-filter: var(--glass);
+    font-size: 0.8125rem;
+}
+.theme-switch legend, .tint-switch legend { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.theme-switch label, .tint-switch label { position: relative; display: block; cursor: pointer; }
+.theme-switch input, .tint-switch input { position: absolute; inset: 0; margin: 0; opacity: 0; cursor: pointer; }
+.theme-switch span { display: block; padding: 0.3rem 0.8rem; border-radius: var(--button-radius); color: var(--ink-soft); }
+.theme-switch input:checked + span { background: var(--button-face); color: var(--button-ink); font-weight: var(--heading-weight); }
+.theme-switch input:focus-visible + span, .tint-switch input:focus-visible + span { outline: 3px solid var(--accent); outline-offset: 2px; }
+@media (hover: hover) { .theme-switch input:not(:checked):hover + span { color: var(--ink); } }
+
+:root[data-theme="sketch"] .tint-switch { display: none; }
+.tint-switch { gap: 2px; padding: 4px 6px; }
+.tint-switch span {
+    display: block;
+    width: 1.25rem;
+    height: 1.25rem;
+    margin: 2px;
+    border-radius: 50%;
+    background: var(--tint);
+    font-size: 0;
+    color: transparent;
+}
+.tint-switch input:checked + span { box-shadow: 0 0 0 2px var(--paper), 0 0 0 4px var(--ink); }
+
+/* On a phone the theme switch shares the brand's row, the tints take the row under them, and the
+   links the row after. */
+@media (max-width: 600px) {
+    .theme-picker { display: contents; }
+    .theme-switch { order: 1; }
+    .tint-switch { order: 2; }
+    .tint-switch span { width: 1.75rem; height: 1.75rem; }
+    .site-header nav { order: 3; flex-basis: 100%; }
+}

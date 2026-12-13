@@ -8,16 +8,9 @@
 <meta name="description" content="Your Mac in a small window, in widgets and the Dynamic Island, and what works on the connection you're using.">
 <link rel="icon" href="../assets/headwire.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
-<script>
-// The theme is picked before the first paint, as on the home page: ?theme=, else the reader's
-// last choice, else Standard.
-(() => {
-    let theme = new URLSearchParams(location.search).get('theme');
-    try { theme ??= localStorage.getItem('headwire-theme'); } catch {}
-    document.documentElement.dataset.theme = theme === 'sketch' ? 'sketch' : 'standard';
-})();
-</script>
+<script src="../v2/js/theme-pick.js"></script>
 <link rel="stylesheet" href="../v2/themes.css">
+<link rel="stylesheet" href="../v2/theme-switch.css">
 <link rel="stylesheet" href="manual.css">
 <script type="module" src="theme.js"></script>
 </head>
@@ -35,7 +28,7 @@
 </nav>
 <fieldset class="theme-switch" hidden>
 <legend>Theme</legend>
-<label><input type="radio" name="theme" value="standard"><span>Standard</span></label>
+<label><input type="radio" name="theme" value="tinted"><span>Tinted</span></label>
 <label><input type="radio" name="theme" value="sketch"><span>Sketch</span></label>
 </fieldset>
 </header>
@@ -70,18 +63,13 @@
 <li>Tap <b class="ui">Picture in Picture</b>. Your Mac moves into a small window.</li>
 </ol>
 </div>
-<p>Input pauses while it’s small. To open it whenever you leave, turn on <b class="ui">Start Picture in Picture automatically</b> in <a href="settings.html#general">General</a>.</p>
+<p>Input pauses while it’s small. To open it whenever you leave, turn on <b class="ui">Picture in Picture</b> in <a href="settings.html#this-device">This iPad</a>, with Mode set to Advanced.</p>
 
 <h2 id="glance">See your Mac in widgets</h2>
 <aside class="video-slot" aria-label="Video">A short video of this is on its way.</aside>
-<div class="task">
-<figure class="shot ipad"><img src="shots/general-glance-ipad-dark.avif" alt="Settings › General, with 1 on Glance at your Mac." loading="lazy"></figure>
-<ol class="steps">
-<li>In <b class="ui">Settings</b> › <b class="ui">General</b>, turn on <b class="ui">Glance at your Mac</b>.</li>
-</ol>
-</div>
-<p>Widgets, and the Dynamic Island on iPhone, then show your Mac’s picture while its sound or Picture in Picture plays. The picture never shows on the Lock Screen.</p>
-<p>These work with or without Glance:</p>
+<p>Touch and hold the <b class="ui">Your Macs</b> widget, tap Edit Widget, and turn on <b class="ui">Show picture</b>. On iPhone, the Live Activity’s <b class="ui">Show picture</b> puts it in the Dynamic Island too.</p>
+<p>Your Mac’s picture then shows while its sound or Picture in Picture plays. The picture never shows on the Lock Screen.</p>
+<p>These work with the picture on or off:</p>
 <ul>
 <li><b class="ui">Your Macs</b> widget: your Macs, to tap.</li>
 <li><b class="ui">Open Mac</b> control: opens a Mac from Control Center.</li>
@@ -91,7 +79,7 @@
 <h2 id="what-works-now">See what works on this connection</h2>
 <aside class="video-slot" aria-label="Video">A short video of this is on its way.</aside>
 <figure class="shot ipad"><img src="shots/capabilities-ipad-dark.avif" alt="What works now over the stream: sections for Picture and Sound, Stream, Keyboard, Pointer and Apple Pencil." loading="lazy"><figcaption>Each row says whether it works now, and why.</figcaption></figure>
-<p>Tap <b class="ui">What works now</b> over the stream. <a href="settings.html#general">Advanced mode</a> adds the stream’s readings.</p>
+<p>In the <a href="settings.html#mode">Debug</a> mode, tap <b class="ui">What works now</b> over the stream, or in Settings under General.</p>
 
 <nav class="pager" aria-label="Pages"><a href="input.html">← Touch, pointer and keyboard</a><a href="settings.html">Settings →</a></nav>
 </main>

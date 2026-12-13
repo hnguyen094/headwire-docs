@@ -1,6 +1,6 @@
 /* Version 2 of the home page: the desk, drawn live or as stills, with the story's copy on cards
    over it. Every colour, face and corner comes from the theme (themes.css), so this sheet lays the
-   page out once for Standard and Sketch alike. Type runs a little under the system's sizes, as in
+   page out once for Tinted and Sketch alike. Type runs a little under the system's sizes, as in
    the app. */
 
 /* The page's side margin at its narrowest, in every theme. The page reaches under the screen's
@@ -47,33 +47,6 @@ img { max-width: 100%; height: auto; display: block; }
 .site-header ul, .site-footer ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; }
 .site-header a:not(.brand) { color: var(--ink); text-decoration: none; }
 .site-header a:not(.brand):hover { text-decoration: underline; }
-
-/* The theme switch: a segmented control of two radio buttons, shown once scripts can keep the
-   choice (js/theme.js). Its name is for screen readers; the two labels say the rest. */
-.theme-switch[hidden] { display: none; }
-.theme-switch {
-    display: flex;
-    margin: 0;
-    padding: 2px;
-    border: var(--tag-border);
-    border-radius: var(--button-radius);
-    background: var(--card);
-    -webkit-backdrop-filter: var(--glass);
-    backdrop-filter: var(--glass);
-    font-size: 0.8125rem;
-}
-.theme-switch legend { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-.theme-switch label { position: relative; display: block; cursor: pointer; }
-.theme-switch input { position: absolute; inset: 0; margin: 0; opacity: 0; cursor: pointer; }
-.theme-switch span { display: block; padding: 0.3rem 0.8rem; border-radius: var(--button-radius); color: var(--ink-soft); }
-.theme-switch input:checked + span { background: var(--button-face); color: var(--button-ink); font-weight: var(--heading-weight); }
-.theme-switch input:focus-visible + span { outline: 3px solid var(--accent); outline-offset: 2px; }
-@media (hover: hover) { .theme-switch input:not(:checked):hover + span { color: var(--ink); } }
-/* On a phone the switch shares the brand's row, and the links take the row under them. */
-@media (max-width: 600px) {
-    .theme-switch { order: 1; }
-    .site-header nav { order: 2; flex-basis: 100%; }
-}
 
 .story { position: relative; }
 /* On a touch screen Safari shows the page under its status bar, where the part scrolled off the

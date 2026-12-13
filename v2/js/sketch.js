@@ -24,7 +24,7 @@ export function solid(tone) {
     });
 }
 
-/** A material for the room behind the desk: a solid of `tone`, which Standard draws as backdrop. */
+/** A material for the room behind the desk: a solid of `tone`, which Tinted draws as backdrop. */
 export function backdrop(tone) {
     const material = solid(tone);
     material.uniforms.kind.value = 2;
@@ -88,10 +88,10 @@ function sketchMaterial(target, grain, layers) {
     });
 }
 
-// The full-screen pass for each theme: Sketch's pencil, or Standard's line work (lines.js).
+// The full-screen pass for each theme: Sketch's pencil, or Tinted's line work (lines.js).
 // The theme picks which `material` the one full-screen triangle draws with.
 function postPass(target, grain, layers) {
-    const materials = { sketch: sketchMaterial(target, grain, layers), standard: linesMaterial(target, sharedFar) };
+    const materials = { sketch: sketchMaterial(target, grain, layers), tinted: linesMaterial(target, sharedFar) };
     const triangle = new THREE.BufferGeometry();
     triangle.setAttribute('position', new THREE.Float32BufferAttribute([-1, -1, 0, 3, -1, 0, -1, 3, 0], 3));
     const quad = new THREE.Mesh(triangle, materials.sketch);
@@ -125,8 +125,8 @@ function saturatedDepth(renderer, target) {
  * up with the scroll by `shift` CSS pixels (paper.js); `resize(width, height, pixel)` takes the
  * canvas size in device pixels and how many device pixels make a CSS pixel; `setScheme(scheme)`
  * draws the next frame in palettes[scheme], and `setTheme(theme)` in the theme's look, 'sketch' or
- * 'standard'; `idleRate` is how many times a second its lines move while nothing else does: the
- * pencil's boil, or none in Standard, whose drawing holds still. With `grain: false` the paper is
+ * 'tinted'; `idleRate` is how many times a second its lines move while nothing else does: the
+ * pencil's boil, or none in Tinted, whose drawing holds still. With `grain: false` the paper is
  * plain.
  */
 export function createSketch(renderer, { grain = true, scheme = 'light', theme = 'sketch' } = {}) {
@@ -145,7 +145,7 @@ export function createSketch(renderer, { grain = true, scheme = 'light', theme =
     const setScheme = (name) => {
         const { ink, paper, screenInk, night } = palettes[name];
         const uniforms = post.materials.sketch.uniforms;
-        setLinesScheme(post.materials.standard, name);
+        setLinesScheme(post.materials.tinted, name);
         uniforms.ink.value.setHex(ink, THREE.NoColorSpace);
         uniforms.paper.value.setHex(paper, THREE.NoColorSpace);
         uniforms.screenInk.value.setHex(screenInk, THREE.NoColorSpace);
@@ -171,7 +171,7 @@ export function createSketch(renderer, { grain = true, scheme = 'light', theme =
         render(scene, camera, boil, shift = 0) {
             const { sketch } = post.materials;
             sketch.uniforms.boil.value = boil;
-            // The scroll moves Sketch's paper; Standard's ground is plain and has nothing to move.
+            // The scroll moves Sketch's paper; Tinted's ground is plain and has nothing to move.
             sketch.uniforms.paperShift.value = shift;
             sharedFar.value = camera.far;
             const sketching = post.material === sketch;
@@ -182,7 +182,7 @@ export function createSketch(renderer, { grain = true, scheme = 'light', theme =
             // The background clears to depth 0, so every silhouette reads as a jump in depth.
             renderer.render(scene, camera);
             if (sketching) layers.drawEdges(camera.far);
-            // Standard's line work goes into a target of its own, and onto the canvas smoothed.
+            // Tinted's line work goes into a target of its own, and onto the canvas smoothed.
             renderer.setRenderTarget(sketching ? null : smoothing.target);
             renderer.render(post.scene, post.camera);
             if (!sketching) smoothing.draw();

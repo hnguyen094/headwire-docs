@@ -75,7 +75,7 @@ function expose(view, models) {
         saturatedDepth: () => view.sketch.saturatedDepth(),
         /**
          * How far the last frame moved the background for the scroll (paper.js): Sketch's paper,
-         * since Standard's ground is plain.
+         * since Tinted's ground is plain.
          */
         backgroundOffsets: () => view.sketch.backgroundOffsets(),
         stats: () => ({ ...summary(view.stats), size: [view.width, view.height], scale: view.scale, calls: view.renderer.info.render.calls }),
