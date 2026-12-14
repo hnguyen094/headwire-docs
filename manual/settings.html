@@ -54,7 +54,7 @@
 <main id="main" class="doc">
 <h1>Settings</h1>
 <p class="lede">Every Settings screen, row by row. Tap <b class="ui">Settings</b> over the stream to open it.</p>
-<nav class="on-page" aria-label="On this page"><h2>On this page</h2><ul><li><a href="#top-level">The top level</a></li><li><a href="#mode">Mode</a></li><li><a href="#mac-page">A Mac’s page</a></li><li><a href="#channel-pages">Channel pages</a></li><li><a href="#capture-card">Capture card</a></li><li><a href="#this-device">This iPad</a></li><li><a href="#picture">Picture</a></li><li><a href="#touch-and-pointer">Touch and pointer</a></li><li><a href="#keyboard">Keyboard</a></li><li><a href="#sound">Sound</a></li><li><a href="#connections">Connections</a></li><li><a href="#appearance">Appearance</a></li><li><a href="#about">About</a></li></ul></nav>
+<nav class="on-page" aria-label="On this page"><h2>On this page</h2><ul><li><a href="#top-level">The top level</a></li><li><a href="#mode">Mode</a></li><li><a href="#mac-page">A Mac’s page</a></li><li><a href="#channel-pages">Channel pages</a></li><li><a href="#capture-card">Capture card</a></li><li><a href="#this-device">This iPad’s own settings</a></li><li><a href="#picture">Picture</a></li><li><a href="#touch-and-pointer">Pointer, touch, and keys</a></li><li><a href="#keyboard">Keyboard</a></li><li><a href="#sound">Sound</a></li><li><a href="#connections">Connections</a></li><li><a href="#appearance">Appearance</a></li><li><a href="#about">About</a></li></ul></nav>
 <p class="note"><b class="ui">Mode</b>, at the bottom of Settings, picks how much shows. A setting you changed shows in every mode, with <b class="ui">Use Automatic</b> where it isn’t a switch.</p>
 
 <h2 id="top-level">The top level</h2>
@@ -65,8 +65,9 @@
 <tr><td>Each Mac</td><td>Its status and <a href="#mac-page">page</a>.</td></tr>
 <tr><td><b>Pair with “<i>name</i>”</b></td><td>The one unpaired Mac nearby.</td></tr>
 <tr><td><b class="ui">Add Mac…</b></td><td><a href="macs.html">Pair another Mac</a>.</td></tr>
-<tr><td><b class="ui">This iPad</b> or <b class="ui">This iPhone</b></td><td><a href="#this-device">Its own settings</a>.</td></tr>
-<tr><td><b class="ui">Appearance</b></td><td>Always.</td></tr>
+<tr><td><b class="ui">Appearance</b>, <b class="ui">Permissions</b></td><td>In General.</td></tr>
+<tr><td><b class="ui">Connections</b>, <b class="ui">Keep screen awake</b>, <b class="ui">Hide controls</b></td><td>In General, in Advanced, or once changed.</td></tr>
+<tr><td><b class="ui">Picture in Picture</b>, <b class="ui">Mac pictures only while charging</b></td><td>Under When you leave Headwire: Debug and Advanced, or once off.</td></tr>
 <tr><td><b class="ui">About</b></td><td><a href="#about">Version, tips, feedback and privacy</a>.</td></tr>
 <tr><td><b class="ui">Mode</b></td><td><a href="#mode">Simple, Advanced or Debug</a>.</td></tr>
 <tr><td><b class="ui">Show extra features</b></td><td>Advanced, or while off: for Headwire Connect from the Headwire website.</td></tr>
@@ -98,7 +99,7 @@
 <tr><td><b class="ui">Forget this Mac</b></td><td>Unpairs it.</td></tr>
 </tbody>
 </table>
-<p>In Simple, a tile shows while you turned its channel off here, or changed <b class="ui">Show</b>. Advanced shows every tile.</p>
+<p>Tiles show in every mode; <b class="ui">Clipboard</b> and <b class="ui">Apple Pencil</b> in Debug, or once changed.</p>
 <h3 id="keys">Keys</h3>
 <p>This Mac’s key and this iPad’s or iPhone’s, to compare with <a href="connect-menu.html#settings-devices">This Mac's key</a> on the Mac.</p>
 
@@ -107,7 +108,7 @@
 <table>
 <tbody>
 <tr><td><b class="ui">Picture</b></td><td>This iPad’s format, and <b class="ui">Show</b>: <b class="ui">Separate</b>, a display of its own, or <b class="ui">Mirror</b>, the same picture as one of the Mac’s displays. In Advanced, with a capture card plugged in, <b class="ui">Capture card format</b>.</td></tr>
-<tr><td><b class="ui">Sound</b></td><td><b class="ui">Play</b> or <b class="ui">Off</b> beside this iPad and beside the Mac, this Mac’s own choice.</td></tr>
+<tr><td><b class="ui">Sound</b></td><td>A check beside this iPad and beside the Mac, this Mac’s own choice.</td></tr>
 <tr><td><b class="ui">Microphone</b></td><td><b class="ui">Use</b>, so the Mac hears this iPad.</td></tr>
 <tr><td><b class="ui">Pointer, touch, and keys</b></td><td>What this iPad drives the Mac with.</td></tr>
 <tr><td><b class="ui">Apple Pencil</b></td><td>iPad: Apple Pencil on the Mac.</td></tr>
@@ -127,85 +128,77 @@
 </tbody>
 </table>
 <h3 id="capture-card-format">The format page</h3>
-<figure class="shot ipad"><img src="shots/settings-capture-card-format-ipad-dark.avif" alt="The capture card’s format page: Resolution, Frame rate and the capture cards seen." loading="lazy"></figure>
-<p>The capture card’s Picture page: <b class="ui">Resolution</b> and <b class="ui">Frame rate</b>, the device with two plugged in, and <b class="ui">Pixel format</b> in Debug.</p>
+<figure class="shot ipad"><img src="shots/settings-capture-card-format-ipad-dark.avif" alt="The capture card’s Picture page in Advanced: Device, Resolution and Frame rate." loading="lazy"></figure>
+<p>The capture card’s Picture page, in Advanced: <b class="ui">Device</b>, <b class="ui">Resolution</b> and <b class="ui">Frame rate</b>, and <b class="ui">Pixel format</b> in Debug.</p>
 
-<h2 id="this-device">This iPad</h2>
+<h2 id="this-device">This iPad’s own settings</h2>
 <aside class="video-slot" aria-label="Video">A short video of this is on its way.</aside>
+<p>On each channel page, this iPad’s row opens its own settings for the channel. They hold for every Mac.</p>
+
+<h3 id="picture">Picture</h3>
+<aside class="video-slot" aria-label="Video">A short video of this is on its way.</aside>
+<figure class="shot ipad"><img src="shots/settings-picture-ipad-dark.avif" alt="This iPad’s Picture settings in Simple: Sharpen." loading="lazy"></figure>
 <table>
 <tbody>
-<tr><td><b class="ui">Picture</b>, <b class="ui">Touch and pointer</b>, <b class="ui">Keyboard</b>, <b class="ui">Sound</b></td><td>The screens below.</td></tr>
-<tr><td><b class="ui">Connections</b></td><td>Advanced, or once you change one.</td></tr>
-<tr><td><b class="ui">Keep screen awake</b></td><td>Advanced, or while off: while your Mac shows.</td></tr>
-<tr><td><b class="ui">Hide controls</b></td><td>Advanced, or while on: swipe down from the top to show them.</td></tr>
-<tr><td><b class="ui">Picture in Picture</b></td><td>Under When you leave Headwire: opens it as you leave.</td></tr>
-<tr><td><b class="ui">Mac pictures only while charging</b></td><td><a href="extras.html#glance">Widget pictures</a> on the charger only.</td></tr>
-</tbody>
-</table>
-
-<h2 id="picture">Picture</h2>
-<aside class="video-slot" aria-label="Video">A short video of this is on its way.</aside>
-<figure class="shot ipad"><img src="shots/settings-picture-ipad-dark.avif" alt="The Picture screen: Scaling and Optimize for." loading="lazy"></figure>
-<table>
-<tbody>
-<tr><td><b class="ui">Scaling</b></td><td><a href="stream.html#scaling">Fit, Fill or Zoom</a>.</td></tr>
-<tr><td><b class="ui">Profile</b></td><td><b class="ui">Sharpness</b>, <b class="ui">Balanced</b>, <b class="ui">Responsiveness</b>, <b class="ui">Battery Life</b> or a saved one (swipe to rename or delete).</td></tr>
+<tr><td><b class="ui">Scaling</b></td><td>Debug, or once changed: <b class="ui">Fit</b>, <b class="ui">Fill</b> (crops the edges) or <b class="ui">Zoom</b> (drops your Mac’s black border).</td></tr>
+<tr><td><b class="ui">Profile</b></td><td>Advanced: <b class="ui">Sharpness</b>, <b class="ui">Balanced</b>, <b class="ui">Responsiveness</b>, <b class="ui">Battery Life</b> or a saved one (swipe to rename or delete).</td></tr>
 <tr><td><b class="ui">HDR</b></td><td>Advanced: <b class="ui">Automatic</b>, <b class="ui">Always</b> or <b class="ui">Off</b>.</td></tr>
-<tr><td><b class="ui">Sharpen</b></td><td>Sharper text while the picture is drawn larger than it arrives, where this iPad or iPhone can, with <b class="ui">Super Resolution</b> under it where offered.</td></tr>
+<tr><td><b class="ui">Sharpen</b></td><td>Sharper text while the picture is drawn larger than it arrives, with <b class="ui">Super Resolution</b> where offered.</td></tr>
 <tr><td><b class="ui">Rules</b></td><td>Advanced: <b class="ui">Optimize for</b>, largest size and frame rate. <b class="ui">Save as Profile…</b> keeps changes.</td></tr>
-<tr><td><b class="ui">Scaling when folded</b></td><td>iPhone Duo, folded.</td></tr>
+<tr><td><b class="ui">Scaling when folded</b></td><td>iPhone Duo, folded, as Scaling.</td></tr>
 <tr><td><b class="ui">External display</b></td><td>While a monitor shows your Mac: what this screen shows.</td></tr>
 <tr><td><b class="ui">Capture cards</b></td><td>Advanced, on iPad: every capture card seen, each opening its <a href="profiles.html">profile</a>.</td></tr>
 </tbody>
 </table>
 
-<h2 id="touch-and-pointer">Touch and pointer</h2>
+<h3 id="touch-and-pointer">Pointer, touch, and keys</h3>
 <aside class="video-slot" aria-label="Video">A short video of this is on its way.</aside>
 <table>
 <tbody>
 <tr><td><b class="ui">Fingers</b></td><td><b class="ui">Pointer</b>, <b class="ui">Trackpad</b> or <b class="ui">Touch</b> (when your Mac takes touches).</td></tr>
 <tr><td><b class="ui">Pointer speed</b></td><td>How fast it moves.</td></tr>
-<tr><td><b class="ui">Natural scrolling</b></td><td>Off flips scrolling.</td></tr>
+<tr><td><b class="ui">Natural scrolling</b></td><td>Advanced: off flips scrolling.</td></tr>
 <tr><td><b class="ui">Inertia</b></td><td>With Trackpad: the pointer coasts after a swipe.</td></tr>
 <tr><td><b class="ui">Pointer style</b></td><td>With a Mac paired: the Mac’s or the iPad’s.</td></tr>
 <tr><td><b class="ui">Snap to controls</b></td><td>With Pointer style set to iPad: <a href="input.html#trackpad-and-mouse">holds the pointer on buttons</a>.</td></tr>
-<tr><td><b class="ui">Three-finger drag</b></td><td>Drag with three fingers.</td></tr>
+<tr><td><b class="ui">Three-finger drag</b></td><td>Advanced: drag with three fingers.</td></tr>
 <tr><td><b class="ui">Scribble</b></td><td>iPad, under Apple Pencil: write to type.</td></tr>
 </tbody>
 </table>
 
-<h2 id="keyboard">Keyboard</h2>
+<h3 id="keyboard">Keyboard</h3>
 <aside class="video-slot" aria-label="Video">A short video of this is on its way.</aside>
 <table>
 <tbody>
 <tr><td><b class="ui">Layout</b></td><td>So Bluetooth types the right letters.</td></tr>
-<tr><td><b class="ui">Mac keys</b></td><td>The strip on the keyboard: <b class="ui">Automatic</b>, <b class="ui">Show</b> or <b class="ui">Hide</b>.</td></tr>
-<tr><td><b class="ui">Autocorrection</b></td><td>On the on-screen keyboard.</td></tr>
+<tr><td><b class="ui">Mac keys</b></td><td>Advanced: the strip on the keyboard: <b class="ui">Automatic</b>, <b class="ui">Show</b> or <b class="ui">Hide</b>.</td></tr>
+<tr><td><b class="ui">Autocorrection</b></td><td>Advanced: on the on-screen keyboard.</td></tr>
 <tr><td><b class="ui">Media and system keys</b></td><td>Advanced: a row of them over the stream.</td></tr>
-<tr><td><b class="ui">Release all keys</b></td><td>Lets go of a stuck key.</td></tr>
+<tr><td><b class="ui">Release all keys</b></td><td>Debug: lets go of a stuck key.</td></tr>
 <tr><td><b class="ui">Shortcuts</b></td><td>Advanced: <a href="input.html#shortcuts">your own shortcuts</a>.</td></tr>
-<tr><td><b class="ui">Custom keys</b></td><td><a href="input.html#custom-keys">Your own keys</a>.</td></tr>
+<tr><td><b class="ui">Custom keys</b></td><td>Advanced: <a href="input.html#custom-keys">your own keys</a>.</td></tr>
 <tr><td><b class="ui">Exact text</b></td><td>Advanced: typing arrives exactly and sooner, with Headwire Connect.</td></tr>
 </tbody>
 </table>
 
-<h2 id="sound">Sound</h2>
+<h3 id="sound">Sound</h3>
 <aside class="video-slot" aria-label="Video">A short video of this is on its way.</aside>
 <table>
 <tbody>
-<tr><td><b class="ui">Play sound on</b></td><td><b class="ui">This iPad</b> or <b class="ui">This iPhone</b>, <b class="ui">Both</b>, or <b class="ui">Mac</b>. A Mac’s own choice on its Sound page wins.</td></tr>
+<tr><td><b class="ui">Play sound on</b></td><td>The capture card’s Sound page: <b class="ui">This iPad</b> or <b class="ui">This iPhone</b>, <b class="ui">Both</b>, or <b class="ui">Mac</b>.</td></tr>
 <tr><td><b class="ui">Volume</b></td><td>The Mac’s sound here.</td></tr>
-<tr><td><b class="ui">Microphone</b></td><td>Lets apps on your Mac record from this iPad’s microphone.</td></tr>
+<tr><td><b class="ui">Microphone</b></td><td>Its own page: lets apps on your Mac record from this iPad’s microphone.</td></tr>
 <tr><td><b class="ui">Sound timing</b></td><td><b class="ui">Earlier</b> or <b class="ui">Later</b>, while sound plays here: always with a capture card, from Advanced with Headwire Connect.</td></tr>
 </tbody>
 </table>
 
 <h2 id="connections">Connections</h2>
 <aside class="video-slot" aria-label="Video">A short video of this is on its way.</aside>
-<figure class="shot ipad"><img src="shots/settings-connections-ipad-dark.avif" alt="The Connections screen: switches for each picture and control connection, and Instant switch." loading="lazy"></figure>
+<figure class="shot ipad"><img src="shots/settings-connections-ipad-dark.avif" alt="The Connections screen: Picture, Connection and Controls for the Mac on screen, then a switch for each picture and control connection." loading="lazy"></figure>
 <table>
 <tbody>
-<tr><td><b class="ui">Picture connections</b></td><td><b class="ui">USB cable</b>, <b class="ui">Capture card</b>, <b class="ui">Local network (Ethernet)</b>, <b class="ui">Local network (Wi-Fi)</b>, <b class="ui">Peer-to-peer Wi-Fi</b>.</td></tr>
+<tr><td><b class="ui">Picture</b>, <b class="ui">Connection</b>, <b class="ui">Controls</b></td><td>As on the <a href="#mac-page">page</a> of the Mac on screen.</td></tr>
+<tr><td><b class="ui">Picture connections</b></td><td><b class="ui">USB cable</b>, <b class="ui">Capture card</b>, <b class="ui">Ethernet</b>, <b class="ui">Wi-Fi</b>, <b class="ui">Peer-to-peer Wi-Fi</b>.</td></tr>
 <tr><td><b class="ui">Control connections</b></td><td><b class="ui">Bluetooth</b>, <b class="ui">Headwire Connect</b>.</td></tr>
 <tr><td><b class="ui">Instant switch</b></td><td>A backup stream: <b class="ui">Off</b>, <b class="ui">When charging</b>, <b class="ui">Smart</b> or <b class="ui">Always</b>.</td></tr>
 </tbody>
