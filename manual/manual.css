@@ -108,16 +108,6 @@ img { max-width: 100%; height: auto; display: block; }
 .shots .shot.ipad { flex-basis: 24rem; }
 .shots .shot.phone.across { flex-basis: 20rem; }
 
-/* Where a short video of the section will go; until it does, a quiet note and no link. */
-.video-slot {
-    margin: 1.25rem 0;
-    padding: 0.75rem 1rem;
-    border: 1px dashed var(--ink-soft);
-    border-radius: var(--card-radius);
-    color: var(--ink-soft);
-    font-size: 0.875rem;
-}
-
 .doc table { border-collapse: collapse; width: 100%; font-size: 0.9375rem; margin: 1rem 0; }
 .doc th, .doc td { text-align: left; vertical-align: top; padding: 0.5rem 0.6rem; border-bottom: var(--rule); }
 
