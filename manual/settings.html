@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
 <title>Settings – Headwire Manual</title>
-<meta name="description" content="Every screen in Headwire’s Settings, row by row, and what each mode shows.">
+<meta name="description" content="Every screen in Headwire’s Settings, row by row.">
 <link rel="icon" href="../assets/headwire.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <script src="../v2/js/theme-pick.js"></script>
@@ -54,8 +54,8 @@
 <main id="main" class="doc">
 <h1>Settings</h1>
 <p class="lede">Every Settings screen, row by row. Tap <b class="ui">Settings</b> over the stream to open it.</p>
-<nav class="on-page" aria-label="On this page"><h2>On this page</h2><ul><li><a href="#top-level">The top level</a></li><li><a href="#mode">Mode</a></li><li><a href="#mac-page">A Mac’s page</a></li><li><a href="#channel-pages">Channel pages</a></li><li><a href="#capture-card">Capture card</a></li><li><a href="#this-device">This iPad’s own settings</a></li><li><a href="#picture">Picture</a></li><li><a href="#touch-and-pointer">Pointer, touch, and keys</a></li><li><a href="#keyboard">Keyboard</a></li><li><a href="#sound">Sound</a></li><li><a href="#connections">Connections</a></li><li><a href="#appearance">Appearance</a></li><li><a href="#about">About</a></li></ul></nav>
-<p class="note"><b class="ui">Mode</b>, at the bottom of Settings, picks how much shows. A setting you changed shows in every mode, with <b class="ui">Use Automatic</b> where it isn’t a switch.</p>
+<nav class="on-page" aria-label="On this page"><h2>On this page</h2><ul><li><a href="#top-level">The top level</a></li><li><a href="#mac-page">A Mac’s page</a></li><li><a href="#channel-pages">Channel pages</a></li><li><a href="#capture-card">Capture card</a></li><li><a href="#this-device">This iPad’s own settings</a></li><li><a href="#picture">Picture</a></li><li><a href="#touch-and-pointer">Pointer, touch, and keys</a></li><li><a href="#keyboard">Keyboard</a></li><li><a href="#sound">Sound</a></li><li><a href="#advanced">Advanced</a></li><li><a href="#debug">Debug</a></li><li><a href="#connections">Connections</a></li><li><a href="#appearance">Appearance</a></li><li><a href="#about">About</a></li></ul></nav>
+<p class="note">The settings most people never need are on <a href="#advanced">Advanced</a>, at the bottom of Settings. A changed setting that isn’t a switch has <b class="ui">Use Automatic</b>.</p>
 
 <h2 id="top-level">The top level</h2>
 <table>
@@ -65,22 +65,8 @@
 <tr><td><b>Pair with “<i>name</i>”</b></td><td>The one unpaired Mac nearby.</td></tr>
 <tr><td><b class="ui">Add Mac…</b></td><td><a href="macs.html">Pair another Mac</a>.</td></tr>
 <tr><td><b class="ui">Appearance</b>, <b class="ui">Permissions</b></td><td>In General.</td></tr>
-<tr><td><b class="ui">Connections</b>, <b class="ui">Keep screen awake</b>, <b class="ui">Hide controls</b></td><td>In General, in Advanced, or once changed.</td></tr>
-<tr><td><b class="ui">Picture in Picture</b>, <b class="ui">Mac pictures only while charging</b></td><td>Under When you leave Headwire: Debug and Advanced, or once off.</td></tr>
-<tr><td><b class="ui">About</b></td><td><a href="#about">Version, tips, feedback and privacy</a>.</td></tr>
-<tr><td><b class="ui">Mode</b></td><td><a href="#mode">Simple, Advanced or Debug</a>.</td></tr>
-<tr><td><b class="ui">Show extra features</b></td><td>Advanced, or while off: for Headwire Connect from the Headwire website.</td></tr>
-<tr><td><b class="ui">Show Headwire Pro features</b></td><td>Advanced, or while off.</td></tr>
-</tbody>
-</table>
-
-<h2 id="mode">Mode</h2>
-<p>Each mode shows what the one before it shows, and changes no setting itself.</p>
-<table>
-<tbody>
-<tr><td><b class="ui">Simple</b></td><td>What you need to use your Mac, and any setting you changed.</td></tr>
-<tr><td><b class="ui">Advanced</b></td><td>Adds connection choices, keys, exact formats and capture card details.</td></tr>
-<tr><td><b class="ui">Debug</b></td><td>Adds the readings support asks for, such as a capture card’s USB ID.</td></tr>
+<tr><td><b class="ui">About</b></td><td><a href="#about">Version, tips, help, feedback and privacy</a>.</td></tr>
+<tr><td><b class="ui">Advanced</b></td><td><a href="#advanced">Everything else</a>.</td></tr>
 </tbody>
 </table>
 
@@ -90,24 +76,20 @@
 <tr><td>Notes</td><td>On the Mac on screen: what to fix.</td></tr>
 <tr><td><b class="ui">Show on screen</b></td><td>Puts this Mac on screen in place of another.</td></tr>
 <tr><td><b class="ui">Channels</b></td><td>A tile for each of <a href="#channel-pages">this Mac’s channels</a>. This iPad’s symbol marks a channel that reaches it, ringed where it is the main screen.</td></tr>
-<tr><td><b class="ui">Connection</b></td><td>Advanced, on the Mac on screen: pin how the <b class="ui">Picture</b> arrives and the <b class="ui">Controls</b> reach it.</td></tr>
-<tr><td><b class="ui">Headwire Connect</b></td><td>Connected or not, once this Mac is paired with it.</td></tr>
+<tr><td><b class="ui">Use Automatic</b></td><td>While a <a href="#connections">connection setting</a> is changed.</td></tr>
 <tr><td><b class="ui">Bluetooth</b></td><td>Connect or disconnect.</td></tr>
-<tr><td><b class="ui">Keys</b></td><td>Advanced, with Headwire Connect: see <a href="#keys">Keys</a>.</td></tr>
 <tr><td><b class="ui">Forget this Mac</b></td><td>Unpairs it.</td></tr>
 </tbody>
 </table>
-<p>Tiles show in every mode; <b class="ui">Clipboard</b> and <b class="ui">Apple Pencil</b> in Debug, or once changed.</p>
-<h3 id="keys">Keys</h3>
-<p>This Mac’s key and this iPad’s or iPhone’s, to compare with <a href="connect-menu.html#settings-devices">This Mac's key</a> on the Mac.</p>
+<p><b class="ui">Clipboard</b> shows while it is off; <a href="#debug">Debug</a> opens it and <b class="ui">Apple Pencil</b> at any time.</p>
 
 <h2 id="channel-pages">Channel pages</h2>
-<p>Each tile opens its page: the devices on the channel, then, in Advanced, links to this iPad’s settings for it.</p>
+<p>Each tile opens its page: the devices on the channel, then this iPad’s settings for it.</p>
 <table>
 <tbody>
-<tr><td><b class="ui">Picture</b></td><td>This iPad’s format, and <b class="ui">Show</b>: <b class="ui">Separate</b>, a display of its own, or <b class="ui">Mirror</b>, the same picture as one of the Mac’s displays. In Advanced, with a capture card plugged in, <b class="ui">Capture card format</b>.</td></tr>
+<tr><td><b class="ui">Picture</b></td><td>This iPad’s format, and <b class="ui">Show</b>: <b class="ui">Separate</b>, a display of its own, or <b class="ui">Mirror</b>, the same picture as one of the Mac’s displays.</td></tr>
 <tr><td><b class="ui">Sound</b></td><td>A check beside this iPad and beside the Mac, this Mac’s own choice.</td></tr>
-<tr><td><b class="ui">Microphone</b></td><td><b class="ui">Use</b>, so the Mac hears this iPad.</td></tr>
+<tr><td><b class="ui">Microphone</b></td><td>A check beside this iPad, so the Mac hears it.</td></tr>
 <tr><td><b class="ui">Pointer, touch, and keys</b></td><td>What this iPad drives the Mac with.</td></tr>
 <tr><td><b class="ui">Apple Pencil</b></td><td>iPad: Apple Pencil on the Mac.</td></tr>
 <tr><td><b class="ui">Clipboard</b></td><td>Whether this iPad shares this Mac’s clipboard.</td></tr>
@@ -118,31 +100,26 @@
 <p>The page of a Mac on the capture card that Headwire can’t name yet.</p>
 <table>
 <tbody>
-<tr><td><b class="ui">Channels</b></td><td><b class="ui">Picture</b>, <b class="ui">Sound</b> and <b class="ui">Pointer, touch, and keys</b>, in Advanced. Picture also shows with two capture cards plugged in, or a pinned format.</td></tr>
+<tr><td><b class="ui">Channels</b></td><td><b class="ui">Picture</b>, <b class="ui">Sound</b> and <b class="ui">Pointer, touch, and keys</b>.</td></tr>
 <tr><td><b>Pair with “<i>name</i>”</b></td><td>Or <b class="ui">Pair with a Mac…</b>.</td></tr>
 <tr><td><b class="ui">Bluetooth</b></td><td>Be this Mac’s keyboard and mouse.</td></tr>
-<tr><td><b class="ui">Capture cards</b></td><td>Advanced: every capture card seen, each opening its <a href="profiles.html">profile</a>.</td></tr>
+<tr><td><b class="ui">Capture cards</b></td><td>While camera access is off: every capture card seen, each opening its <a href="profiles.html">profile</a>.</td></tr>
 </tbody>
 </table>
 <h3 id="capture-card-format">The format page</h3>
-<figure class="shot ipad"><img src="shots/settings-capture-card-format-ipad-dark.avif" alt="The capture card’s Picture page in Advanced: Device, Resolution and Frame rate." loading="lazy"></figure>
-<p>The capture card’s Picture page, in Advanced: <b class="ui">Device</b>, <b class="ui">Resolution</b> and <b class="ui">Frame rate</b>, and <b class="ui">Pixel format</b> in Debug.</p>
+<p>The capture card’s Picture page: <b class="ui">Device</b>, with two capture cards plugged in. <b class="ui">Resolution</b> and <b class="ui">Frame rate</b> are on <a href="#advanced">Advanced</a>, <b class="ui">Pixel format</b> on <a href="#debug">Debug</a>.</p>
 
 <h2 id="this-device">This iPad’s own settings</h2>
 <p>On each channel page, this iPad’s row opens its own settings for the channel. They hold for every Mac.</p>
 
 <h3 id="picture">Picture</h3>
-<figure class="shot ipad"><img src="shots/settings-picture-ipad-dark.avif" alt="This iPad’s Picture settings in Simple: Sharpen." loading="lazy"></figure>
+<figure class="shot ipad"><img src="shots/settings-picture-ipad-dark.avif" alt="This iPad’s Picture settings: Sharpen." loading="lazy"></figure>
 <table>
 <tbody>
-<tr><td><b class="ui">Scaling</b></td><td>Debug, or once changed: <b class="ui">Fit</b>, <b class="ui">Fill</b> (crops the edges) or <b class="ui">Zoom</b> (drops your Mac’s black border).</td></tr>
-<tr><td><b class="ui">Profile</b></td><td>Advanced: <b class="ui">Sharpness</b>, <b class="ui">Balanced</b>, <b class="ui">Responsiveness</b>, <b class="ui">Battery Life</b> or a saved one (swipe to rename or delete).</td></tr>
-<tr><td><b class="ui">HDR</b></td><td>Advanced: <b class="ui">Automatic</b>, <b class="ui">Always</b> or <b class="ui">Off</b>.</td></tr>
+<tr><td><b class="ui">Profile</b></td><td>With Headwire Connect: <b class="ui">Sharpness</b>, <b class="ui">Balanced</b>, <b class="ui">Responsiveness</b>, <b class="ui">Battery Life</b> or a saved one (swipe to rename or delete).</td></tr>
 <tr><td><b class="ui">Sharpen</b></td><td>Sharper text while the picture is drawn larger than it arrives, with <b class="ui">Super Resolution</b> where offered.</td></tr>
-<tr><td><b class="ui">Rules</b></td><td>Advanced: <b class="ui">Optimize for</b>, largest size and frame rate. <b class="ui">Save as Profile…</b> keeps changes.</td></tr>
-<tr><td><b class="ui">Scaling when folded</b></td><td>iPhone Duo, folded, as Scaling.</td></tr>
+<tr><td><b class="ui">Rules</b></td><td>Under the profiles: <b class="ui">Optimize for</b>, largest size and frame rate. <b class="ui">Save as Profile…</b> keeps changes.</td></tr>
 <tr><td><b class="ui">External display</b></td><td>While a monitor shows your Mac: what this screen shows.</td></tr>
-<tr><td><b class="ui">Capture cards</b></td><td>Advanced, on iPad: every capture card seen, each opening its <a href="profiles.html">profile</a>.</td></tr>
 </tbody>
 </table>
 
@@ -151,12 +128,8 @@
 <tbody>
 <tr><td><b class="ui">Fingers</b></td><td><b class="ui">Pointer</b>, <b class="ui">Trackpad</b> or <b class="ui">Touch</b> (when your Mac takes touches).</td></tr>
 <tr><td><b class="ui">Pointer speed</b></td><td>How fast it moves.</td></tr>
-<tr><td><b class="ui">Natural scrolling</b></td><td>Advanced: off flips scrolling.</td></tr>
-<tr><td><b class="ui">Inertia</b></td><td>With Trackpad: the pointer coasts after a swipe.</td></tr>
 <tr><td><b class="ui">Pointer style</b></td><td>With a Mac paired: the Mac’s or the iPad’s.</td></tr>
 <tr><td><b class="ui">Snap to controls</b></td><td>With Pointer style set to iPad: <a href="input.html#trackpad-and-mouse">holds the pointer on buttons</a>.</td></tr>
-<tr><td><b class="ui">Three-finger drag</b></td><td>Advanced: drag with three fingers.</td></tr>
-<tr><td><b class="ui">Scribble</b></td><td>iPad, under Apple Pencil: write to type.</td></tr>
 </tbody>
 </table>
 
@@ -164,13 +137,6 @@
 <table>
 <tbody>
 <tr><td><b class="ui">Layout</b></td><td>So Bluetooth types the right letters.</td></tr>
-<tr><td><b class="ui">Mac keys</b></td><td>Advanced: the strip on the keyboard: <b class="ui">Automatic</b>, <b class="ui">Show</b> or <b class="ui">Hide</b>.</td></tr>
-<tr><td><b class="ui">Autocorrection</b></td><td>Advanced: on the on-screen keyboard.</td></tr>
-<tr><td><b class="ui">Media and system keys</b></td><td>Advanced: a row of them over the stream.</td></tr>
-<tr><td><b class="ui">Release all keys</b></td><td>Debug: lets go of a stuck key.</td></tr>
-<tr><td><b class="ui">Shortcuts</b></td><td>Advanced: <a href="input.html#shortcuts">your own shortcuts</a>.</td></tr>
-<tr><td><b class="ui">Custom keys</b></td><td>Advanced: <a href="input.html#custom-keys">your own keys</a>.</td></tr>
-<tr><td><b class="ui">Exact text</b></td><td>Advanced: typing arrives exactly and sooner, with Headwire Connect.</td></tr>
 </tbody>
 </table>
 
@@ -180,15 +146,45 @@
 <tr><td><b class="ui">Play sound on</b></td><td>The capture card’s Sound page: <b class="ui">This iPad</b> or <b class="ui">This iPhone</b>, <b class="ui">Both</b>, or <b class="ui">Mac</b>.</td></tr>
 <tr><td><b class="ui">Volume</b></td><td>The Mac’s sound here.</td></tr>
 <tr><td><b class="ui">Microphone</b></td><td>Its own page: lets apps on your Mac record from this iPad’s microphone.</td></tr>
-<tr><td><b class="ui">Sound timing</b></td><td><b class="ui">Earlier</b> or <b class="ui">Later</b>, while sound plays here: always with a capture card, from Advanced with Headwire Connect.</td></tr>
+<tr><td><b class="ui">Sound timing</b></td><td><b class="ui">Earlier</b> or <b class="ui">Later</b>, while the capture card’s sound plays here. Headwire Connect’s is on <a href="#advanced">Advanced</a>.</td></tr>
 </tbody>
 </table>
+
+<h2 id="advanced">Advanced</h2>
+<p>The last row of Settings, as in Safari’s settings.</p>
+<table>
+<tbody>
+<tr><td>Picture</td><td><b class="ui">HDR</b> (<b class="ui">Automatic</b>, <b class="ui">Always</b> or <b class="ui">Off</b>), and <b class="ui">Super Resolution</b> where offered.</td></tr>
+<tr><td>Pointer, touch, and keys</td><td><b class="ui">Natural scrolling</b> (off flips scrolling), <b class="ui">Inertia</b> (with Trackpad, the pointer coasts after a swipe), <b class="ui">Three-finger drag</b>, and on iPad <b class="ui">Scribble</b> (write to type).</td></tr>
+<tr><td>Keyboard</td><td><b class="ui">Mac keys</b> (<b class="ui">Automatic</b>, <b class="ui">Show</b> or <b class="ui">Hide</b>), <b class="ui">Autocorrection</b>, <b class="ui">Media and system keys</b>, <a href="input.html#shortcuts">Shortcuts</a>, <a href="input.html#custom-keys">Custom keys</a>, and <b class="ui">Exact text</b> (typing arrives exactly and sooner, with Headwire Connect).</td></tr>
+<tr><td>Sound</td><td><b class="ui">Volume</b> and Headwire Connect’s <b class="ui">Sound timing</b>, while your Mac’s sound plays here.</td></tr>
+<tr><td>Capture card</td><td><b class="ui">Resolution</b> and <b class="ui">Frame rate</b> of the capture card plugged in, and <a href="profiles.html">Capture cards</a>.</td></tr>
+<tr><td><a href="#connections">Connections</a></td><td>How the picture and controls reach your Mac.</td></tr>
+<tr><td>When you leave Headwire</td><td><b class="ui">Mac pictures only while charging</b>.</td></tr>
+<tr><td><b class="ui">Keep screen awake</b>, <b class="ui">Hide controls</b></td><td>Swipe down from the top to show hidden controls.</td></tr>
+<tr><td><b class="ui">Show extra features</b>, <b class="ui">Show Headwire Pro features</b></td><td>For Headwire Connect from the Headwire website, and Headwire Pro.</td></tr>
+<tr><td><b class="ui">Debug</b></td><td><a href="#debug">The readings support asks for</a>.</td></tr>
+</tbody>
+</table>
+
+<h2 id="debug">Debug</h2>
+<table>
+<tbody>
+<tr><td><a href="extras.html#what-works-now">What works now</a>, <a href="extras.html#picture-in-picture">Picture in Picture</a>, <b class="ui">Release all keys</b></td><td>Release all keys lets go of a stuck key.</td></tr>
+<tr><td><b class="ui">Scaling</b></td><td><b class="ui">Fit</b>, <b class="ui">Fill</b> (crops the edges) or <b class="ui">Zoom</b> (drops your Mac’s black border); on iPhone Duo also <b class="ui">Scaling when folded</b>.</td></tr>
+<tr><td>Capture card</td><td><b class="ui">Pixel format</b>, and Capture cards with each one’s readings, such as its USB ID.</td></tr>
+<tr><td>The stream</td><td><b class="ui">Encoder</b>, <b class="ui">Delay</b> and <b class="ui">Round trip</b>, while read.</td></tr>
+<tr><td>Each Mac with Headwire Connect</td><td>Whether it is connected, <a href="#keys">Keys</a>, Clipboard, Apple Pencil and Bluetooth.</td></tr>
+</tbody>
+</table>
+<h3 id="keys">Keys</h3>
+<p>This Mac’s key and this iPad’s or iPhone’s, to compare with <a href="connect-menu.html#settings-devices">This Mac's key</a> on the Mac.</p>
 
 <h2 id="connections">Connections</h2>
 <figure class="shot ipad"><img src="shots/settings-connections-ipad-dark.avif" alt="The Connections screen: Picture, Connection and Controls for the Mac on screen, then a switch for each picture and control connection." loading="lazy"></figure>
 <table>
 <tbody>
-<tr><td><b class="ui">Picture</b>, <b class="ui">Connection</b>, <b class="ui">Controls</b></td><td>As on the <a href="#mac-page">page</a> of the Mac on screen.</td></tr>
+<tr><td><b class="ui">Picture</b>, <b class="ui">Connection</b>, <b class="ui">Controls</b></td><td>For the Mac on screen: how the picture arrives and the controls reach it.</td></tr>
 <tr><td><b class="ui">Picture connections</b></td><td><b class="ui">USB cable</b>, <b class="ui">Capture card</b>, <b class="ui">Ethernet</b>, <b class="ui">Wi-Fi</b>, <b class="ui">Peer-to-peer Wi-Fi</b>.</td></tr>
 <tr><td><b class="ui">Control connections</b></td><td><b class="ui">Bluetooth</b>, <b class="ui">Headwire Connect</b>.</td></tr>
 <tr><td><b class="ui">Instant switch</b></td><td>A backup stream: <b class="ui">Off</b>, <b class="ui">When charging</b>, <b class="ui">Smart</b> or <b class="ui">Always</b>.</td></tr>
@@ -199,11 +195,12 @@
 <p><b class="ui">Theme</b>: <b class="ui">Tinted</b> or <b class="ui">Sketch</b>. Tinted adds its <b class="ui">Tint</b>, Teal at first.</p>
 
 <h2 id="about">About</h2>
-<figure class="shot ipad"><img src="shots/settings-about-ipad-dark.avif" alt="The About screen: Version, Tip the developer, Send feedback, Share usage data, Headwire Connect for Mac, Privacy Policy and Acknowledgements." loading="lazy"></figure>
+<figure class="shot ipad"><img src="shots/settings-about-ipad-dark.avif" alt="The About screen: Version, Tip the developer, Headwire Manual, Troubleshooting, Support, Send feedback, Share usage data, Headwire Connect for Mac, Privacy Policy and Acknowledgements." loading="lazy"></figure>
 <table>
 <tbody>
 <tr><td><b class="ui">Version</b></td><td>The version and build.</td></tr>
 <tr><td><b class="ui">Tip the developer</b></td><td>A tip.</td></tr>
+<tr><td><b class="ui">Headwire Manual</b>, <b class="ui">Troubleshooting</b>, <b class="ui">Support</b></td><td>This manual, <a href="troubleshooting.html">Troubleshooting</a> and <a href="../support/">Support</a>.</td></tr>
 <tr><td><b class="ui">Send feedback</b></td><td>An email with the versions filled in.</td></tr>
 <tr><td><b class="ui">Share usage data</b></td><td>Features used and crashes, never your screen.</td></tr>
 <tr><td><b class="ui">Headwire Connect for Mac</b></td><td>Where to get it.</td></tr>
